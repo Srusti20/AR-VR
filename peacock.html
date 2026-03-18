@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animals - Peacock</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: white;
+            background-color: #121212;
+            padding: 20px;
+            text-align: center;
+        }
+        .content-container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+        }
+        .content-container img {
+            max-width: 100%;
+            border-radius: 10px;
+        }
+        .message {
+            font-size: 1.5em;
+            color: #ffcc00;
+            margin-top: 20px;
+        }
+        .qr-container {
+            margin-top: 30px;
+        }
+        .qr-container img {
+            width: 150px;
+            height: 150px;
+            border-radius: 10px;
+        }
+        .back-btn {
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: #ff6600;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        .back-btn:hover {
+            background-color: #ff3300;
+        }
+    </style>
+</head>
+<body>
+    <div class="content-container">
+        <h1>Peacock</h1>
+        <img src="peacock.jpg" alt="Peacock Image">
+        <p class="message">Scan and Enjoy!</p>
+
+        <!-- Audio Player -->
+        <audio controls>
+            <source src="peacock-sound.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+
+        <!-- QR Code Container -->
+        <div class="qr-container">
+            <img src="qr-code-placeholder.jpg" alt="QR Code">
+        </div>
+
+        <div class="btn-container">
+            <a href="animals.html" class="back-btn">Back to Categories</a>
+        </div>
+    </div>
+</body>
+</html>

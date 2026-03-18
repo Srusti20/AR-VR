@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planets - AR Explorers</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            padding: 50px 20px;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 10px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3em;
+            color: #ffcc00;
+        }
+        .category-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        .item {
+            width: 22%;
+            margin: 15px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+        .item a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .item img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .item h3 {
+            font-size: 1.5em;
+            margin-top: 10px;
+            color: #ffcc00;
+        }
+        .btn-container {
+            margin-top: 30px;
+            text-align: center;
+        }
+        .btn {
+            padding: 10px 20px;
+            font-size: 1.2em;
+            background-color: #ff6600;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        .btn:hover {
+            background-color: #ff3300;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Planets</h1>
+    </header>
+
+    <div class="category-container">
+        <div class="item">
+            <a href="planet.html?planet=Mercury">
+                <img src="Mercury.jpg" alt="Mercury">
+                <h3>Mercury</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="planet.html?planet=Venus">
+                <img src="Venus.jpg" alt="Venus">
+                <h3>Venus</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="planet.html?planet=Earth">
+                <img src="Earth.jpg" alt="Earth">
+                <h3>Earth</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="planet.html?planet=Mars">
+                <img src="Mars.jpg" alt="Mars">
+                <h3>Mars</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="planet.html?planet=Jupiter">
+                <img src="Jupiter.jpg" alt="Jupiter">
+                <h3>Jupiter</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="planet.html?planet=Saturn">
+                <img src="Saturn.jpg" alt="Saturn">
+                <h3>Saturn</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="planet.html?planet=Uranus">
+                <img src="Uranus.jpg" alt="Uranus">
+                <h3>Uranus</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="planet.html?planet=Neptune">
+                <img src="Neptune.jpg" alt="Neptune">
+                <h3>Neptune</h3>
+            </a>
+        </div>
+    </div>
+
+    <div class="btn-container">
+        <a href="index.html" class="btn">Back to Home</a>
+    </div>
+
+</body>
+</html>

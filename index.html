@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AR Explorers</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: url('Background') no-repeat center center fixed;
+            background-size: cover;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        header {
+            padding: 50px 20px;
+            background: rgba(0, 0, 0, 0.6); /* Semi-transparent background */
+            border-radius: 10px;
+            text-align: center;
+            width: 80%; /* Adjust width for better layout */
+            max-width: 800px; /* Max width to ensure it doesn't stretch too much */
+        }
+        h1 {
+            font-size: 3em;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+            color: #ffcc00;
+        }
+        p {
+            font-size: 1.5em;
+            width: 80%;
+            margin: auto;
+            line-height: 1.6;
+            color: #e0e0e0;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #ffcc00;
+        }
+        .explore-text {
+            font-size: 2em;
+            font-weight: bold;
+            color: #00ccff; /* New highlight color for "Click Here to Explore" */
+            margin-top: 30px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .btn-container {
+            margin-top: 40px;
+        }
+        .btn {
+            padding: 10px 20px;
+            font-size: 1.2em;
+            background-color: #ff6600;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        .btn:hover {
+            background-color: #ff3300;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to AR Explorers</h1>
+        <p>Step into the world of Augmented Reality!</p>
+        <p><span class="highlight">Scan QR codes </span> to bring 3D models to life with music and Enjoy immersive experiences.</p>
+        <p>Explore categories like animals, vehicles, fashion, and more.</p>
+        <p><span class="highlight">Designed for kids to learn and have fun!</span></p>
+        <div class="explore-text">Click Here to Explore!!!!</div>
+        <div class="btn-container">
+            <a href="next-page.html" class="btn">Click Next to Explore</a>
+        </div>
+    </header>
+</body>
+</html>

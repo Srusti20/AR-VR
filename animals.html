@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animals - AR Explorers</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            padding: 50px 20px;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 10px;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3em;
+            color: #ffcc00;
+        }
+        .category-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            margin-top: 20px;
+        }
+        .item {
+            width: 22%;
+            margin: 15px;
+            background: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+        }
+        .item a {
+            text-decoration: none;
+            color: inherit;
+        }
+        .item img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        .item h3 {
+            font-size: 1.5em;
+            margin-top: 10px;
+            color: #ffcc00;
+        }
+        .btn-container {
+            margin-top: 30px;
+            text-align: center;
+        }
+        .btn {
+            padding: 10px 20px;
+            font-size: 1.2em;
+            background-color: #ff6600;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+        .btn:hover {
+            background-color: #ff3300;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Animals</h1>
+    </header>
+
+    <div class="category-container">
+        <div class="item">
+            <a href="animal.html?animal=Lion">
+                <img src="lion.jpg" alt="Lion">
+                <h3>Lion</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="animal.html?animal=Elephant">
+                <img src="elephant.jpg" alt="Elephant">
+                <h3>Elephant</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="animal.html?animal=Tiger">
+                <img src="tiger.jpg" alt="Tiger">
+                <h3>Tiger</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="animal.html?animal=Giraffe">
+                <img src="giraffe.jpg" alt="Giraffe">
+                <h3>Giraffe</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="animal.html?animal=Monkey">
+                <img src="monkey.jpg" alt="Monkey">
+                <h3>Monkey</h3>
+            </a>
+        </div>
+        <div class="item">
+            <a href="animal.html?animal=Kangaroo">
+                <img src="kangaroo.jpg" alt="Kangaroo">
+                <h3>Kangaroo</h3>
+            </a>
+        </div>
+    </div>
+
+    <div class="btn-container">
+        <a href="index.html" class="btn">Back to Home</a>
+    </div>
+
+</body>
+</html>
